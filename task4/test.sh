@@ -48,5 +48,7 @@ run_test() {
 
 run_test "Task 4 - Simple HTML" "simple.html" "simple_expected.html"
 run_test "Task 4 - L1.html" "L1.html" "L1_expected.html"
+run_test "Task 4 - All heading levels h1-h6/H1-H6" "levels.html" "levels_expected.html"
+run_test "Task 4 - Multiline heading on one line" "multiline.html" "multiline_expected.html"
 
 echo -e "\nTask 4: All tests passed!"
