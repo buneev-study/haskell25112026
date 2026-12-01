@@ -10,6 +10,16 @@
   (major1) == 0 && (major2) <  1 || \
   (major1) == 0 && (major2) == 1 && (minor) <= 0)
 #endif /* MIN_VERSION_main */
+/* package array-0.5.8.0 */
+#ifndef VERSION_array
+#define VERSION_array "0.5.8.0"
+#endif /* VERSION_array */
+#ifndef MIN_VERSION_array
+#define MIN_VERSION_array(major1,major2,minor) (\
+  (major1) <  0 || \
+  (major1) == 0 && (major2) <  5 || \
+  (major1) == 0 && (major2) == 5 && (minor) <= 8)
+#endif /* MIN_VERSION_array */
 /* package base-4.20.2.0 */
 #ifndef VERSION_base
 #define VERSION_base "4.20.2.0"
@@ -30,6 +40,16 @@
   (major1) == 0 && (major2) <  12 || \
   (major1) == 0 && (major2) == 12 && (minor) <= 2)
 #endif /* MIN_VERSION_bytestring */
+/* package regex-base-0.94.0.3 */
+#ifndef VERSION_regex_base
+#define VERSION_regex_base "0.94.0.3"
+#endif /* VERSION_regex_base */
+#ifndef MIN_VERSION_regex_base
+#define MIN_VERSION_regex_base(major1,major2,minor) (\
+  (major1) <  0 || \
+  (major1) == 0 && (major2) <  94 || \
+  (major1) == 0 && (major2) == 94 && (minor) <= 0)
+#endif /* MIN_VERSION_regex_base */
 /* package regex-pcre-builtin-0.95.2.3.8.44 */
 #ifndef VERSION_regex_pcre_builtin
 #define VERSION_regex_pcre_builtin "0.95.2.3.8.44"
