@@ -13,5 +13,7 @@ main = do
     hSetEncoding stdin utf8
     hSetEncoding stdout utf8
     filePath <- getLine
-    content <- readFile filePath
+    handle <- openFile filePath ReadMode
+    hSetEncoding handle utf8
+    content <- hGetContents handle
     print (countTags content)

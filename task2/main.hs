@@ -14,7 +14,12 @@ main = do
     hSetEncoding stdin utf8
     hSetEncoding stdout utf8
     filePath <- getLine
-    content <- readFile filePath
+    handle <- openFile filePath ReadMode
+    hSetEncoding handle utf8
+    content <- hGetContents handle
     let linesList = lines content
-    writeFile "output2.txt" (unlines (everyThird linesList))
+    out <- openFile "output2.txt" WriteMode
+    hSetEncoding out utf8
+    hPutStr out (unlines (everyThird linesList))
+    hClose out
     putStrLn "Saved to output2.txt"

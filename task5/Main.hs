@@ -6,6 +6,7 @@ import System.IO
 
 main :: IO ()
 main = do
+    hSetEncoding stdout utf8
     filePath <- getLine
     text <- B.readFile filePath
     let pattern = B.pack "(?is)<h3[^>]*>.*?</h3>"
@@ -20,6 +21,7 @@ main = do
 enc :: IO ()
 enc = do
     openhandle <- openFile "pre_output5.txt" ReadMode
+    hSetEncoding openhandle utf8
     cp <- mkTextEncoding "cp866"
     writehandle <- openFile "output5.txt" WriteMode
     hSetEncoding writehandle cp
